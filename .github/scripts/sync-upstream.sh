@@ -14,6 +14,10 @@ if [ -f .github/scripts/make-rea-plugin-claude-ai-compatible.sh ]; then
   bash .github/scripts/make-rea-plugin-claude-ai-compatible.sh
   git add -f plugins/rea
 fi
+if [ -f .github/scripts/make-openai-marketplace.sh ]; then
+  bash .github/scripts/make-openai-marketplace.sh "$upstream"
+  git add -f .agents .codex-plugin
+fi
 git add -u
 git add .claude-plugin
 
