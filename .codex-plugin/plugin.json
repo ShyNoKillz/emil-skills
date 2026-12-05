@@ -20,5 +20,6 @@
     "shortDescription": "Skills for designers and engineers to build better user interfaces: animation, motion, gestures, polish, and design review.",
     "developerName": "Emil Kowalski",
     "category": "Developer Tools"
-  }
+  },
+  "version": "1.0.0"
 }

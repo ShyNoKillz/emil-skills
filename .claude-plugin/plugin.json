@@ -15,5 +15,6 @@
     "ui",
     "design-engineering"
   ],
-  "icon": "./.claude-plugin/icon.png"
+  "icon": "./.claude-plugin/icon.png",
+  "version": "1.0.0"
 }
