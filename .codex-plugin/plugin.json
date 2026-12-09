@@ -1,5 +1,6 @@
 {
   "name": "emil",
+  "version": "1.0.0+fork.1",
   "description": "Skills for designers and engineers to build better user interfaces: animation, motion, gestures, polish, and design review.",
   "author": {
     "name": "Emil Kowalski",
@@ -20,6 +21,5 @@
     "shortDescription": "Skills for designers and engineers to build better user interfaces: animation, motion, gestures, polish, and design review.",
     "developerName": "Emil Kowalski",
     "category": "Developer Tools"
-  },
-  "version": "1.0.0"
+  }
 }

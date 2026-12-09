@@ -1,6 +1,7 @@
 {
   "name": "emil",
   "description": "Skills for designers and engineers to build better user interfaces: animation, motion, gestures, polish, and design review.",
+  "version": "1.0.0+fork.1",
   "author": {
     "name": "Emil Kowalski",
     "url": "https://emilkowal.ski"
@@ -15,6 +16,5 @@
     "ui",
     "design-engineering"
   ],
-  "icon": "./.claude-plugin/icon.png",
-  "version": "1.0.0"
+  "icon": "./.claude-plugin/icon.png"
 }
